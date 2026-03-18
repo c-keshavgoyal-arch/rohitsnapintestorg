@@ -1,0 +1,1598 @@
+{
+  "name": "ticket",
+  "conditions": [
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Sell - Fund Not Received",
+            "Sell - Unable to Sell",
+            "Sell - OTP Not Received"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Issue in selling gold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Sell - Unable to Sell - KYC Below ?10K",
+            "Sell - How to sell gold?",
+            "Sell - Buy and Sell Price Difference"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Query on selling gold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Buy - Transaction Successful - Gold Not Credited",
+            "Buy - Unable to Buy",
+            "Buy - Account Blocked / Flagged",
+            "Buy - Transaction Failed - Money Debited Gold not Received"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Issue in buying gold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Buy - Live Gold Price Query",
+            "Buy - How to buy Gold through Paytm",
+            "Buy - Transaction status related"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Query on buying gold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold Account - Enquiry about Gold Locker Balance",
+            "Gold Account - Complaint about Gold Locker Balance",
+            "Gold Account - Gold App-Page not working",
+            "Gold Account - Old Number Balance Transfer",
+            "Death Claim - Documents Required",
+            "Gold Account - Incorrect name/Address on Invoice",
+            "Gold Account - I am unable to close my Gold account"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Issue with Gold Account'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold Account - I want to know more about Paytm Gold",
+            "Gold Account - How to check my gold balance & transactions",
+            "Gold Account - Where can I see the invoice for my Gold orders?",
+            "Gold - Closure of Gold Account"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Query on Gold Account'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold Delivery - Unable to Track Order"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Issue with Gold Delivery'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold Delivery - Address Not Serviceable",
+            "Gold Delivery - Order Cancellation Related",
+            "Gold Delivery - Order Information"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Query on Gold Delivery'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "KYC - Verification Pending - PAN Issue",
+            "KYC - Verification Pending - Aadhar Issue",
+            "KYC - Verification Pending - Selfie Issue",
+            "KYC - Verification Failed",
+            "KYC - Unable to Add Bank",
+            "KYC - Risk Flag / Compliance Hold"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Issue with Gold KYC'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "KYC - User Intervention Stage",
+            "KYC - Process Information",
+            "KYC - Bank Account Verification Failed"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Query with Gold KYC'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "SIP - Unable to cancel",
+            "SIP - Auto Debit",
+            "SIP - Amount Debited Without Confirmation",
+            "SIP - Unable to Upgrade SIP",
+            "SIP - Unable to remove Auto -Pay",
+            "SIP - Unable to Pause SIP",
+            "SIP - Deductions amount same even after upgrading SIP",
+            "SIP - Deduction still happening after pausing SIP"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Issue with Gold Savings Plan'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "SIP - Paymode Info required",
+            "SIP - Cancel Saving Plan",
+            "SIP - Change Deduction Date",
+            "SIP - Upgrade / Pause",
+            "SIP - How to Upgrade",
+            "SIP - How to Pause",
+            "SIP - Upgrade limit",
+            "SIP - Pause Duration",
+            "SIP - Pause duration for daily",
+            "SIP - Pause duration for weekly",
+            "SIP - Pause duration for monthly"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Query on Gold Savings Plan'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Non Lending - Other Vertical",
+            "Non Lending - Buy Gold Loan"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Not related to Gold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold Campaign - Cash back Not Credited",
+            "Gold Campaign - Gold Not Credited",
+            "Gold Rush Campaign - Voucher not received",
+            "Gold Rush Campaign - Issue with Voucher redemption",
+            "Gold Promo - Cashback not received",
+            "Gold Promo - Promo Code Not Working"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Cashback or Promocode related issue'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold Campaign - Information",
+            "Gold Promo - Promo Code - User not eligible",
+            "Gold Promo - Promo related - T&C Information shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Query Cashback or Promocode'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Compliance - SEBI Guideline Query"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold-SEBI Compliance for buying Gold Issue'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "General Query - VOC not clear",
+            "General Query - benefits of Digital Gold",
+            "General Query - What is Digital Gold",
+            "General Query - Gold Delivery",
+            "General Query - How to buy Digital Gold",
+            "General Query - Limit related (Buy & Sell)",
+            "General Query - Nominee related",
+            "General Query - MMTC and Paytm Gold differences and benefits",
+            "International user - Gold purchase restricted abroad",
+            "Regional Language Issue",
+            "General Query - Why do we need Paytm UPI ID to sell gold?",
+            "General Query - Payment Modes"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - General query'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold-Coin-Redemption Issue",
+            "Gold-Coin-Scratch Card Not Received",
+            "Gold-Coin-Scratch Card Expired",
+            "Gold-Coin-Variable Gold Coin Issue",
+            "Gold-Coin-Paytm Gold Points Expired"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Issue Coins'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold-Coin-Gold Coins Conversion Related",
+            "Gold-Coin-Redemption & Withdrawal Information",
+            "Gold-Coin-Minimum Balance Requirement"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l2"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l1 == 'Gold - Query Coins'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Ask customer to wait -TAT Shared",
+            "Funds credited successfully",
+            "Bank statement required",
+            "Add Bank Flow",
+            "Sell - Insufficient Corporate Balance",
+            "Case escalated",
+            "Sell Issue - Sell blocked, Tech/Risk/Cart error",
+            "Sell Issue - Sell blocked, Exhaused sell txn limit",
+            "Add Bank Flow - Not Visible"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Sell - Fund Not Received'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Case Escalated",
+            "Sell - Down Time/Outage",
+            "Sell Issue - Sell blocked, Tech/Risk/Cart error"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Sell - Unable to Sell'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "OTP informed shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Sell - OTP Not Received'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Sell - Unable to Sell - KYC Below ?10K'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY Steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Sell - How to sell gold?'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Price Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Sell - Buy and Sell Price Difference'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Refund timeline shared - Within TAT",
+            "Case Escalated - outside TAT"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Buy - Transaction Successful - Gold Not Credited'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Ask for error screenshot",
+            "Buy - Down Time/Outage"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Buy - Unable to Buy'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Risk Blocked-Information shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Buy - Account Blocked / Flagged'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Transaction Failed amount debited"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Buy - Transaction Failed - Money Debited Gold not Received'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Price Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Buy - Live Gold Price Query'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Buy - How to buy Gold through Paytm'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared - Transaction Related"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Buy - Transaction status related'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "GST information shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Account - Enquiry about Gold Locker Balance'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Ask for screenshot"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Account - Complaint about Gold Locker Balance'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Troubleshoot steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Account - Gold App-Page not working'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Old and new number asked",
+            "No balance found on old number",
+            "Verification Documents Asked",
+            "Missing/incomplete Documents",
+            "Silver Amount Transferred",
+            "Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Account - Old Number Balance Transfer'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold Amount Transferred",
+            "Asked for Documents",
+            "Case escalated",
+            "Incomplete Documents"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Death Claim - Documents Required'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Name/address issue on invoice"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Account - Incorrect name/Address on Invoice'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Account Closure - Request Raised"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Account - I am unable to close my Gold account'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Features / Benefits shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Account - I want to know more about Paytm Gold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Account - How to check my gold balance & transactions'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Account - Where can I see the invoice for my Gold orders?'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold - Closure of Gold Account'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Delivery - Beyond TAT"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Delivery - Unable to Track Order'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Pincode not serviceable"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Delivery - Address Not Serviceable'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Order success - Cancellation not allowed"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Delivery - Order Cancellation Related'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Shipped - Within TAT"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Delivery - Order Information'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Pan Issue - Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'KYC - Verification Pending - PAN Issue'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Aadhaar - Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'KYC - Verification Pending - Aadhar Issue'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Selfie Issue - Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'KYC - Verification Pending - Selfie Issue'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "KYC Information shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'KYC - Verification Failed'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'KYC - Unable to Add Bank'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Compliance related - Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'KYC - Risk Flag / Compliance Hold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Re-try process Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'KYC - User Intervention Stage'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'KYC - Process Information'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "KYC Information shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'KYC - Bank Account Verification Failed'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "SIP- Down Time/Outage",
+            "Ask for error screenshot"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Unable to cancel'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Bank statement required",
+            "Insufficient Balance",
+            "Process explained-cooling period"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Auto Debit'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Amount Debited Without Confirmation'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Unable to Upgrade SIP'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Unable to remove Auto -Pay'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Unable to Pause SIP'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Deductions amount same even after upgrading SIP'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Deduction still happening after pausing SIP'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Paymode Info required'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Cancel Saving Plan'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Change Deduction Date'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Upgrade / Pause'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - How to Upgrade'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - How to Pause'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Upgrade limit'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Pause Duration'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Pause duration for daily'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Pause duration for weekly'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'SIP - Pause duration for monthly'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Other vertical - Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Non Lending - Other Vertical'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Other vertical - Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Non Lending - Buy Gold Loan'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Eligible but Cashback Not Received - Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Campaign - Cash back Not Credited'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Eligible but Cashback Not Received - Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Campaign - Gold Not Credited'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Eligible but Voucher Not Received - Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Rush Campaign - Voucher not received'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Unable to redeem voucher - Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Rush Campaign - Issue with Voucher redemption'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Cashback not received - Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Promo - Cashback not received'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "User not Eligible"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Promo - Promo Code Not Working'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Campaign related - Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Campaign - Information'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Promo - Promo Code - User not eligible'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Customer is not aware about T&C"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold Promo - Promo related - T&C Information shared'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Compliance Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Compliance - SEBI Guideline Query'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Ask to elaborate the issue"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - VOC not clear'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - benefits of Digital Gold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - What is Digital Gold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - Gold Delivery'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "DIY steps shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - How to buy Digital Gold'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - Limit related (Buy & Sell)'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - Nominee related'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Benefits of buying gold through Paytm Gold",
+            "Cost difference between selling MMTC Gold vs Paytm Gold",
+            "Gold Locker - Dual Balance Explanation",
+            "Want to invest in MMTC-PAAP instead of Paytmgold"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - MMTC and Paytm Gold differences and benefits'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Currently gold purchase restricted from abroad"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'International user - Gold purchase restricted abroad'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Elaborate issue English/Hind"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Regional Language Issue'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - Why do we need Paytm UPI ID to sell gold?'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'General Query - Payment Modes'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Gold Coin - Risk Flag / Compliance Hold"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold-Coin-Redemption Issue'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Case escalated"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold-Coin-Scratch Card Not Received'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold-Coin-Scratch Card Expired'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold-Coin-Gold Coins Conversion Related'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold-Coin-Variable Gold Coin Issue'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold-Coin-Redemption & Withdrawal Information'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold-Coin-Paytm Gold Points Expired'"
+    },
+    {
+      "effects": [
+        {
+          "allowed_values": [
+            "Information Shared"
+          ],
+          "fields": [
+            "custom_fields.issue_category_l3"
+          ],
+          "show": true
+        }
+      ],
+      "expression": "custom_fields.issue_category_l2 == 'Gold-Coin-Minimum Balance Requirement'"
+    }
+  ]
+}
